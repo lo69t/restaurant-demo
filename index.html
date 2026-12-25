@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مطعم النخلة — أكل بيتي ومشاوي (ديمو)</title>
+<meta name="description" content="موقع مطعم تجريبي: حساب، منيو بأقسام وأسعار، سلة، طلب، ورقم طلب. البيانات في المتصفح.">
+<meta name="theme-color" content="#231611">
+<link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body data-theme="restaurant">
+<header class="site-header" id="app-header"></header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>الأكل اللي نفسك فيه، من مطبخ بيتي</h1>
+      <p>فطار ومشاوي وأكل بيتي وحلويات. اطلب من المنيو، السلة بتتحسب لوحدها، والتوصيل مجاني فوق 250 جنيه.</p>
+      <div class="hero-meta"><span>توصيل 20 ج.م</span><span>مجاني فوق 250 ج.م</span><span>الدفع عند الاستلام</span></div>
+    </div>
+    <div class="hero-card">
+      <b>إزاي تطلب</b>
+      <ul><li>اعمل حساب أو سجّل دخول</li><li>اختار من المنيو وضيف للسلة</li><li>أكد الطلب وخد رقمه</li><li>تابع طلباتك من صفحة طلباتي</li></ul>
+    </div>
+  </div>
+</section>
+
+<main class="wrap">
+  <div class="demo-note">دي نسخة تجريبية: الحساب والطلبات بتتخزن في المتصفح على جهازك، مفيش سيرفر ولا دفع حقيقي.</div>
+  <div class="section-head">
+    <h2>المنيو</h2>
+    <p>24 صنف في 5 أقسام — كل الأسعار بالجنيه المصري</p>
+  </div>
+  <div class="search-row"><input id="search" type="search" placeholder="دوّر على صنف…" autocomplete="off"></div>
+  <div class="chips" id="chips"></div>
+  <div id="catalog"></div>
+</main>
+
+<footer id="app-footer"></footer>
+<div id="toast"></div>
+
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
